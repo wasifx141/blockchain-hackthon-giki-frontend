@@ -19,6 +19,7 @@ import { Route as WorkspaceDashboardRouteImport } from './routes/_workspace/dash
 import { Route as WorkspaceHistoryRouteImport } from './routes/_workspace/history'
 import { Route as WorkspaceSettingsRouteImport } from './routes/_workspace/settings'
 import { Route as WorkspaceSimulateRouteImport } from './routes/_workspace/simulate'
+import { Route as WorkspaceConvertRouteImport } from './routes/_workspace/convert'
 import { Route as DocsIndexRouteImport } from './routes/docs.index'
 import { Route as DocsSlugRouteImport } from './routes/docs.$slug'
 import { Route as WorkspaceDeploymentsIndexRouteImport } from './routes/_workspace/deployments/index'
@@ -73,6 +74,11 @@ const WorkspaceSimulateRoute = WorkspaceSimulateRouteImport.update({
   path: '/simulate',
   getParentRoute: () => WorkspaceRoute,
 } as any)
+const WorkspaceConvertRoute = WorkspaceConvertRouteImport.update({
+  id: '/convert',
+  path: '/convert',
+  getParentRoute: () => WorkspaceRoute,
+} as any)
 const DocsIndexRoute = DocsIndexRouteImport.update({
   id: '/',
   path: '/',
@@ -105,6 +111,7 @@ export interface FileRoutesByFullPath {
   '/history': typeof WorkspaceHistoryRoute
   '/settings': typeof WorkspaceSettingsRoute
   '/simulate': typeof WorkspaceSimulateRoute
+  '/convert': typeof WorkspaceConvertRoute
   '/docs/$slug': typeof DocsSlugRoute
   '/docs/': typeof DocsIndexRoute
   '/deployments/new': typeof WorkspaceDeploymentsNewRoute
@@ -119,6 +126,7 @@ export interface FileRoutesByTo {
   '/history': typeof WorkspaceHistoryRoute
   '/settings': typeof WorkspaceSettingsRoute
   '/simulate': typeof WorkspaceSimulateRoute
+  '/convert': typeof WorkspaceConvertRoute
   '/docs/$slug': typeof DocsSlugRoute
   '/docs': typeof DocsIndexRoute
   '/deployments/new': typeof WorkspaceDeploymentsNewRoute
@@ -136,6 +144,7 @@ export interface FileRoutesById {
   '/_workspace/history': typeof WorkspaceHistoryRoute
   '/_workspace/settings': typeof WorkspaceSettingsRoute
   '/_workspace/simulate': typeof WorkspaceSimulateRoute
+  '/_workspace/convert': typeof WorkspaceConvertRoute
   '/docs/$slug': typeof DocsSlugRoute
   '/docs/': typeof DocsIndexRoute
   '/_workspace/deployments/new': typeof WorkspaceDeploymentsNewRoute
@@ -153,6 +162,7 @@ export interface FileRouteTypes {
     | '/history'
     | '/settings'
     | '/simulate'
+    | '/convert'
     | '/docs/$slug'
     | '/docs/'
     | '/deployments/new'
@@ -167,6 +177,7 @@ export interface FileRouteTypes {
     | '/history'
     | '/settings'
     | '/simulate'
+    | '/convert'
     | '/docs/$slug'
     | '/docs'
     | '/deployments/new'
@@ -183,6 +194,7 @@ export interface FileRouteTypes {
     | '/_workspace/history'
     | '/_workspace/settings'
     | '/_workspace/simulate'
+    | '/_workspace/convert'
     | '/docs/$slug'
     | '/docs/'
     | '/_workspace/deployments/new'
@@ -269,6 +281,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WorkspaceSimulateRouteImport
       parentRoute: typeof WorkspaceRoute
     }
+    '/_workspace/convert': {
+      id: '/_workspace/convert'
+      path: '/convert'
+      fullPath: '/convert'
+      preLoaderRoute: typeof WorkspaceConvertRouteImport
+      parentRoute: typeof WorkspaceRoute
+    }
     '/docs/': {
       id: '/docs/'
       path: '/'
@@ -306,6 +325,7 @@ interface WorkspaceRouteChildren {
   WorkspaceHistoryRoute: typeof WorkspaceHistoryRoute
   WorkspaceSettingsRoute: typeof WorkspaceSettingsRoute
   WorkspaceSimulateRoute: typeof WorkspaceSimulateRoute
+  WorkspaceConvertRoute: typeof WorkspaceConvertRoute
   WorkspaceDeploymentsNewRoute: typeof WorkspaceDeploymentsNewRoute
   WorkspaceDeploymentsIndexRoute: typeof WorkspaceDeploymentsIndexRoute
 }
@@ -316,6 +336,7 @@ const WorkspaceRouteChildren: WorkspaceRouteChildren = {
   WorkspaceHistoryRoute: WorkspaceHistoryRoute,
   WorkspaceSettingsRoute: WorkspaceSettingsRoute,
   WorkspaceSimulateRoute: WorkspaceSimulateRoute,
+  WorkspaceConvertRoute: WorkspaceConvertRoute,
   WorkspaceDeploymentsNewRoute: WorkspaceDeploymentsNewRoute,
   WorkspaceDeploymentsIndexRoute: WorkspaceDeploymentsIndexRoute,
 }

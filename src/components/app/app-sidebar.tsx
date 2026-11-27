@@ -1,5 +1,5 @@
 import { Link, useRouterState } from "@tanstack/react-router";
-import { LayoutDashboard, MessageSquareText, Rocket, History, Settings, Plus, Sparkles, Workflow, BookOpen } from "lucide-react";
+import { LayoutDashboard, MessageSquareText, Rocket, History, Settings, Plus, Sparkles, Workflow, BookOpen, ArrowLeftRight } from "lucide-react";
 import {
   Sidebar, SidebarContent, SidebarFooter, SidebarGroup, SidebarGroupContent, SidebarGroupLabel, SidebarHeader,
   SidebarMenu, SidebarMenuButton, SidebarMenuItem, useSidebar,
@@ -11,6 +11,7 @@ const items = [
   { title: "Chat", url: "/chat", icon: MessageSquareText },
   { title: "Simulation", url: "/simulate", icon: Workflow },
   { title: "Deployments", url: "/deployments", icon: Rocket },
+  { title: "Convert", url: "/convert", icon: ArrowLeftRight },
   { title: "History", url: "/history", icon: History },
   { title: "Docs", url: "/docs", icon: BookOpen },
   { title: "Settings", url: "/settings", icon: Settings },
