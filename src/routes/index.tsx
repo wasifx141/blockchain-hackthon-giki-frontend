@@ -33,7 +33,7 @@ const steps = [
 function Eyebrow({ n, children }: { n: string; children: string }) {
   return (
     <div data-reveal className="flex items-center gap-4">
-      <span className="glass rounded-full border px-3.5 py-0.5 font-mono text-[11px] text-primary">{n}</span>
+      <span className="glass rounded-full border px-3.5 py-0.5 font-mono text-[13px] text-primary">{n}</span>
       <span className="eyebrow">{children}</span>
       <span className="h-px flex-1 bg-border" />
     </div>
@@ -99,7 +99,7 @@ function Landing() {
                   <div key={i} className="flex items-center gap-4 border-r px-11 py-8">
                     <ChainIcon chain={c.id} />
                     <span className="text-sm font-medium text-foreground">{c.name}</span>
-                    <span className="font-mono text-[11px] text-muted-foreground">{c.avgFee}</span>
+                    <span className="font-mono text-[13px] text-muted-foreground">{c.avgFee}</span>
                   </div>
                 ))}
               </div>

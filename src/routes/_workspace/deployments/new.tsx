@@ -153,7 +153,7 @@ function CompileAndDeploy() {
             <div className="space-y-3">
               <div className="flex items-center justify-between">
                 <Label htmlFor="source">Solidity source</Label>
-                <span className="font-mono text-[11px] text-muted-foreground">{source.split("\n").length} lines</span>
+                <span className="font-mono text-[13px] text-muted-foreground">{source.split("\n").length} lines</span>
               </div>
               <div className="overflow-hidden rounded-2xl border border-ink-border bg-ink focus-within:border-primary/50">
                 <div className="flex items-center gap-3 border-b border-ink-border px-4 py-3 font-mono text-xs text-ink-muted">

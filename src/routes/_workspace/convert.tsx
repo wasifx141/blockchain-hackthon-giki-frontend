@@ -229,7 +229,7 @@ function ConvertPage() {
                 {fromChain?.name ?? "Source"} · paste Solidity
               </p>
             </div>
-            <span className="font-mono text-[10px] text-muted-foreground">.sol</span>
+            <span className="font-mono text-[12px] text-muted-foreground">.sol</span>
           </div>
           <textarea
             value={source}

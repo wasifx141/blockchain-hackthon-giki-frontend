@@ -20,7 +20,7 @@ export function StatCard({ label, value, delta, icon: Icon, positive = true, del
           ))}
         </div>
       </div>
-      <div className={cn("mt-3 inline-flex items-center gap-1.5 font-mono text-[11px]", positive ? "text-success" : "text-destructive")}>
+      <div className={cn("mt-3 inline-flex items-center gap-1.5 font-mono text-[13px]", positive ? "text-success" : "text-destructive")}>
         {positive ? <ArrowUpRight className="size-3" /> : <ArrowDownRight className="size-3" />}
         {delta} <span className="text-muted-foreground">/ 7d</span>
       </div>

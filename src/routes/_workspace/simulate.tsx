@@ -93,7 +93,7 @@ function SimulatePage() {
                 <button onClick={() => go(n)}
                   className={cn("w-full rounded-2xl px-4 py-4 text-left transition-all duration-500", n === i ? "bg-accent" : "hover:bg-accent/50", n < i && "opacity-50", n > i && "opacity-70")}>
                   <div className="flex items-center gap-4">
-                    <span className={cn("grid size-7 shrink-0 place-items-center rounded-full border font-mono text-[11px] transition-colors", n === i ? "border-primary text-primary" : "text-muted-foreground")}>{n + 1}</span>
+                    <span className={cn("grid size-7 shrink-0 place-items-center rounded-full border font-mono text-[13px] transition-colors", n === i ? "border-primary text-primary" : "text-muted-foreground")}>{n + 1}</span>
                     <span className="text-sm font-medium text-foreground">{s.title}</span>
                   </div>
                   <AnimatePresence initial={false}>

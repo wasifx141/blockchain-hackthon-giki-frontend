@@ -37,12 +37,12 @@ export function CodeBlock({ code, filename = "Contract.sol", className, collapse
       <div className="flex items-center gap-3 border-b border-ink-border bg-ink-border/20 px-4 py-3">
         <FileCode2 className="size-3.5 text-primary" />
         <span className="font-mono text-xs text-ink-foreground">{filename}</span>
-        <span className="rounded-full border border-ink-border px-2 py-px font-mono text-[10px] text-ink-muted">solidity</span>
-        <span className="ml-auto font-mono text-[10px] text-ink-muted">{lines.length} lines</span>
+        <span className="rounded-full border border-ink-border px-2 py-px font-mono text-[12px] text-ink-muted">solidity</span>
+        <span className="ml-auto font-mono text-[12px] text-ink-muted">{lines.length} lines</span>
         <button
           type="button"
           onClick={() => { void navigator.clipboard?.writeText(code); setCopied(true); setTimeout(() => setCopied(false), 1500); }}
-          className="inline-flex h-6 items-center gap-1.5 rounded-full px-3 text-[11px] text-ink-muted transition-colors hover:bg-ink-border/60 hover:text-ink-foreground"
+          className="inline-flex h-6 items-center gap-1.5 rounded-full px-3 text-[13px] text-ink-muted transition-colors hover:bg-ink-border/60 hover:text-ink-foreground"
         >
           {copied ? <Check className="size-3 text-success" /> : <Copy className="size-3" />}
           {copied ? "Copied" : "Copy"}

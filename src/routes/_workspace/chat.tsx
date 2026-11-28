@@ -80,7 +80,7 @@ function ChatPage() {
                       >
                         <div className="flex items-center justify-between gap-3">
                           <span className="truncate text-sm font-medium text-foreground">{c.title}</span>
-                          <span className="shrink-0 text-[11px] text-muted-foreground">{c.at}</span>
+                          <span className="shrink-0 text-[13px] text-muted-foreground">{c.at}</span>
                         </div>
                         <span className="block truncate text-xs text-muted-foreground">{c.preview}</span>
                       </button>
@@ -171,7 +171,7 @@ function ChatPage() {
               <ArrowUp />
             </Button>
           </form>
-          <p className="mx-auto mt-2 flex max-w-3xl items-center justify-center gap-2 text-[11px] text-muted-foreground">
+          <p className="mx-auto mt-2 flex max-w-3xl items-center justify-center gap-2 text-[13px] text-muted-foreground">
             <Sparkles className="size-3" /> Always deploy to a testnet first. ChainPilot never holds your keys.
           </p>
         </div>

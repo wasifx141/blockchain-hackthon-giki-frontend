@@ -30,6 +30,10 @@
  */
 
 @theme inline {
+  --text-xs: 0.8125rem;
+  --text-xs--line-height: 1.25rem;
+  --text-sm: 0.9375rem;
+  --text-sm--line-height: 1.4rem;
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -104,7 +108,7 @@
   --secondary: oklch(0.23 0.016 60);
   --secondary-foreground: oklch(0.93 0.035 85);
   --muted: oklch(0.23 0.016 60);
-  --muted-foreground: oklch(0.72 0.03 80);
+  --muted-foreground: oklch(0.8 0.03 80);
   --accent: oklch(0.26 0.02 60);
   --accent-foreground: oklch(0.93 0.035 85);
   --destructive: oklch(0.65 0.2 25);
@@ -143,7 +147,7 @@
 .light {
   color-scheme: light;
   --background: oklch(0.95 0.025 85);
-  --foreground: oklch(0.2 0.02 60);
+  --foreground: oklch(0.15 0.02 60);
   --card: oklch(0.97 0.02 85);
   --card-foreground: oklch(0.2 0.02 60);
   --popover: oklch(0.97 0.02 85);
@@ -155,7 +159,7 @@
   --secondary: oklch(0.91 0.03 85);
   --secondary-foreground: oklch(0.25 0.02 70);
   --muted: oklch(0.91 0.03 85);
-  --muted-foreground: oklch(0.45 0.03 65);
+  --muted-foreground: oklch(0.36 0.03 60);
   --accent: oklch(0.89 0.035 85);
   --accent-foreground: oklch(0.2 0.02 70);
   --success: oklch(0.58 0.14 155);
@@ -198,7 +202,7 @@
 
 @layer base {
   html { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
-  body { font-feature-settings: "ss01", "cv11"; }
+  body { font-feature-settings: "ss01", "cv11"; font-weight: 500; }
   h1, h2, h3, h4 { letter-spacing: -0.04em; }
 }
 
@@ -223,8 +227,8 @@
   background-size: 20px 20px;
 }
 @utility eyebrow {
-  font-size: 12px;
-  font-weight: 500;
+  font-size: 13px;
+  font-weight: 600;
   letter-spacing: 0;
   color: var(--muted-foreground);
 }

@@ -38,7 +38,7 @@ export function AppTopbar() {
         <div className="ml-auto flex items-center gap-2">
           <button className="hidden h-8 items-center gap-3 rounded-full border px-4 text-xs text-muted-foreground transition-colors hover:border-primary/30 hover:text-foreground md:inline-flex">
             <Search className="size-3.5" /> Search
-            <kbd className="ml-3 font-mono text-[10px] text-muted-foreground/70">⌘K</kbd>
+            <kbd className="ml-3 font-mono text-[12px] text-muted-foreground/70">⌘K</kbd>
           </button>
           <ThemeToggle />
           <button aria-label="Notifications" className="relative grid size-8 place-items-center rounded-full text-muted-foreground transition-colors hover:bg-accent hover:text-foreground">
@@ -61,7 +61,7 @@ export function AppTopbar() {
                   {chains.map((c) => (
                     <DropdownMenuRadioItem key={c.id} value={c.id} className="gap-3">
                       <ChainIcon chain={c.id} size="sm" /> <span className="flex-1">{c.name}</span>
-                      <span className="font-mono text-[10px] text-muted-foreground">{c.mainnetId}</span>
+                      <span className="font-mono text-[12px] text-muted-foreground">{c.mainnetId}</span>
                     </DropdownMenuRadioItem>
                   ))}
                 </DropdownMenuRadioGroup>
@@ -72,7 +72,7 @@ export function AppTopbar() {
           </div>
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
-              <button aria-label="Account" className="ml-1 grid size-8 place-items-center rounded-full bg-gradient-primary text-[11px] font-semibold text-primary-foreground">AR</button>
+              <button aria-label="Account" className="ml-1 grid size-8 place-items-center rounded-full bg-gradient-primary text-[13px] font-semibold text-primary-foreground">AR</button>
             </DropdownMenuTrigger>
             <DropdownMenuContent align="end" className="w-56">
               <DropdownMenuLabel className="font-normal">

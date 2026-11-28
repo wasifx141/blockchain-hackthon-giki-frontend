@@ -151,10 +151,10 @@ function DeploymentsPage() {
                           </DropdownMenuTrigger>
                           <DropdownMenuContent align="end" className="w-60">
                             <DropdownMenuLabel className="text-xs font-normal text-muted-foreground">Copy</DropdownMenuLabel>
-                            <DropdownMenuItem onClick={() => copy(d.address, "Contract address")}><Copy /> Contract address <span className="ml-auto font-mono text-[10px] text-muted-foreground">{shortAddress(d.address)}</span></DropdownMenuItem>
-                            <DropdownMenuItem onClick={() => copy(d.txHash, "Transaction hash")}><Hash /> Transaction hash <span className="ml-auto font-mono text-[10px] text-muted-foreground">{shortAddress(d.txHash)}</span></DropdownMenuItem>
-                            <DropdownMenuItem onClick={() => copy(String(chainIdOf(d)), "Chain ID")}><Link2 /> Chain ID <span className="ml-auto font-mono text-[10px] text-muted-foreground">{chainIdOf(d)}</span></DropdownMenuItem>
-                            <DropdownMenuItem onClick={() => copy(d.deployer, "Deployer address")}><UserRound /> Deployer address <span className="ml-auto font-mono text-[10px] text-muted-foreground">{shortAddress(d.deployer)}</span></DropdownMenuItem>
+                            <DropdownMenuItem onClick={() => copy(d.address, "Contract address")}><Copy /> Contract address <span className="ml-auto font-mono text-[12px] text-muted-foreground">{shortAddress(d.address)}</span></DropdownMenuItem>
+                            <DropdownMenuItem onClick={() => copy(d.txHash, "Transaction hash")}><Hash /> Transaction hash <span className="ml-auto font-mono text-[12px] text-muted-foreground">{shortAddress(d.txHash)}</span></DropdownMenuItem>
+                            <DropdownMenuItem onClick={() => copy(String(chainIdOf(d)), "Chain ID")}><Link2 /> Chain ID <span className="ml-auto font-mono text-[12px] text-muted-foreground">{chainIdOf(d)}</span></DropdownMenuItem>
+                            <DropdownMenuItem onClick={() => copy(d.deployer, "Deployer address")}><UserRound /> Deployer address <span className="ml-auto font-mono text-[12px] text-muted-foreground">{shortAddress(d.deployer)}</span></DropdownMenuItem>
                             <DropdownMenuItem onClick={() => copy(d.prompt, "AI prompt")}><MessageSquareText /> AI prompt</DropdownMenuItem>
                             <DropdownMenuSeparator />
                             <DropdownMenuItem onClick={() => setSelected(d)}><ExternalLink /> View details</DropdownMenuItem>
