@@ -82,14 +82,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "ChainPilot — Deploy smart contracts with AI" },
+      { title: "AvaCore — Deploy smart contracts with AI" },
       { name: "description", content: "Describe a smart contract, review audited code and deploy to any EVM chain in minutes." },
-      { name: "author", content: "ChainPilot" },
-      { property: "og:title", content: "ChainPilot — Deploy smart contracts with AI" },
+      { name: "author", content: "AvaCore" },
+      { property: "og:title", content: "AvaCore — Deploy smart contracts with AI" },
       { property: "og:description", content: "Describe a smart contract, review audited code and deploy to any EVM chain in minutes." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@chainpilot" },
+      { name: "twitter:site", content: "@avacore" },
     ],
     links: [
       {
@@ -101,7 +101,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap",
       },
     ],
   }),

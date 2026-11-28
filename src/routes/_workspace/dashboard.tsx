@@ -13,9 +13,9 @@ import { activity, chainById, deployments, formatDate, formatDateTime, shortAddr
 export const Route = createFileRoute("/_workspace/dashboard")({
   head: () => ({
     meta: [
-      { title: "Dashboard — ChainPilot" },
+      { title: "Dashboard — AvaCore" },
       { name: "description", content: "Overview of your smart contract deployments and activity." },
-      { property: "og:title", content: "Dashboard — ChainPilot" },
+      { property: "og:title", content: "Dashboard — AvaCore" },
       { property: "og:description", content: "Overview of your smart contract deployments and activity." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

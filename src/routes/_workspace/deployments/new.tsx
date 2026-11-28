@@ -16,9 +16,9 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/_workspace/deployments/new")({
   head: () => ({
     meta: [
-      { title: "Compile and deploy — ChainPilot" },
+      { title: "Compile and deploy — AvaCore" },
       { name: "description", content: "Compile your contract, pass every safety gate and deploy from your own wallet." },
-      { property: "og:title", content: "Compile and deploy — ChainPilot" },
+      { property: "og:title", content: "Compile and deploy — AvaCore" },
       { property: "og:description", content: "Compile your contract, pass every safety gate and deploy from your own wallet." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
@@ -153,7 +153,7 @@ function CompileAndDeploy() {
             <div className="space-y-3">
               <div className="flex items-center justify-between">
                 <Label htmlFor="source">Solidity source</Label>
-                <span className="font-mono text-[11px] text-muted-foreground">{source.split("\n").length} lines</span>
+                <span className="font-mono text-[13px] text-muted-foreground">{source.split("\n").length} lines</span>
               </div>
               <div className="overflow-hidden rounded-2xl border border-ink-border bg-ink focus-within:border-primary/50">
                 <div className="flex items-center gap-3 border-b border-ink-border px-4 py-3 font-mono text-xs text-ink-muted">

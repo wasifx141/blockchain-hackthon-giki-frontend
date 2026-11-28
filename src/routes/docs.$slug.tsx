@@ -13,12 +13,12 @@ export const Route = createFileRoute("/docs/$slug")({
   head: ({ loaderData }) => ({
     meta: loaderData
       ? [
-          { title: `${loaderData.page.title} — ChainPilot Docs` },
+          { title: `${loaderData.page.title} — AvaCore Docs` },
           { name: "description", content: loaderData.page.lead },
-          { property: "og:title", content: `${loaderData.page.title} — ChainPilot Docs` },
+          { property: "og:title", content: `${loaderData.page.title} — AvaCore Docs` },
           { property: "og:description", content: loaderData.page.lead },
         ]
-      : [{ title: "ChainPilot Docs" }, { name: "robots", content: "noindex" }],
+      : [{ title: "AvaCore Docs" }, { name: "robots", content: "noindex" }],
   }),
   component: DocPageView,
   notFoundComponent: () => (

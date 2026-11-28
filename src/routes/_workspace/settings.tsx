@@ -13,9 +13,9 @@ import type { ReactNode } from "react";
 export const Route = createFileRoute("/_workspace/settings")({
   head: () => ({
     meta: [
-      { title: "Settings — ChainPilot" },
+      { title: "Settings — AvaCore" },
       { name: "description", content: "Manage your profile, wallets, API keys, notifications and billing." },
-      { property: "og:title", content: "Settings — ChainPilot" },
+      { property: "og:title", content: "Settings — AvaCore" },
       { property: "og:description", content: "Manage your profile, wallets, API keys, notifications and billing." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
@@ -51,7 +51,7 @@ function SettingsPage() {
         </TabsList>
 
         <TabsContent value="profile" className="space-y-8">
-          <Panel title="Profile" description="How you appear across ChainPilot." footer={<Button className="shadow-button" onClick={save}>Save changes</Button>}>
+          <Panel title="Profile" description="How you appear across AvaCore." footer={<Button className="shadow-button" onClick={save}>Save changes</Button>}>
             <div className="flex items-center gap-6">
               <span className="grid size-14 place-items-center rounded-full bg-primary-soft text-lg font-semibold text-primary ring-1 ring-primary/15">AR</span>
               <Button variant="outline" size="sm">Change avatar</Button>

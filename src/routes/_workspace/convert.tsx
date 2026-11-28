@@ -28,13 +28,13 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/_workspace/convert")({
   head: () => ({
     meta: [
-      { title: "Convert to another chain — ChainPilot" },
+      { title: "Convert to another chain — AvaCore" },
       {
         name: "description",
         content:
           "Paste Solidity, pick a from → to pair, and retarget the same source for gated deploy.",
       },
-      { property: "og:title", content: "Convert to another chain — ChainPilot" },
+      { property: "og:title", content: "Convert to another chain — AvaCore" },
       {
         property: "og:description",
         content:
@@ -131,7 +131,7 @@ function ConvertPage() {
     await new Promise((r) => setTimeout(r, 900));
 
     const name = guessContractName(source);
-    const banner = `// ChainPilot retarget — ${fromChain?.name ?? fromChainId} → ${toChain.name} ${toChain.testnet}\n// Same Solidity source; deploy target updated for gated compile.\n`;
+    const banner = `// AvaCore retarget — ${fromChain?.name ?? fromChainId} → ${toChain.name} ${toChain.testnet}\n// Same Solidity source; deploy target updated for gated compile.\n`;
     setContractName(name);
     setOutput(`${banner}${source.trim()}\n`);
     setWarnings([
@@ -229,7 +229,7 @@ function ConvertPage() {
                 {fromChain?.name ?? "Source"} · paste Solidity
               </p>
             </div>
-            <span className="font-mono text-[10px] text-muted-foreground">.sol</span>
+            <span className="font-mono text-[12px] text-muted-foreground">.sol</span>
           </div>
           <textarea
             value={source}

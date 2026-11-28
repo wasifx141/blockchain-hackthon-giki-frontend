@@ -70,10 +70,10 @@ function SideNode({ icon: Icon, label, sub, value, active, side }: { icon: typeo
     >
       <span className={cn("grid size-9 place-items-center rounded-2xl bg-muted transition-colors duration-500 sm:size-11", active ? "text-primary" : "text-foreground")}><Icon className="size-4 sm:size-5" /></span>
       <div className="px-1">
-        <p className="text-[11px] font-medium text-foreground sm:text-sm">{label}</p>
-        <p className="mt-0.5 hidden font-mono text-[10px] text-muted-foreground sm:block">{sub}</p>
+        <p className="text-[13px] font-medium text-foreground sm:text-sm">{label}</p>
+        <p className="mt-0.5 hidden font-mono text-[12px] text-muted-foreground sm:block">{sub}</p>
       </div>
-      {value !== undefined && <p className="text-[11px] text-foreground sm:text-sm"><CountUp value={value} /> <span className="hidden text-muted-foreground sm:inline">AVAX</span></p>}
+      {value !== undefined && <p className="text-[13px] text-foreground sm:text-sm"><CountUp value={value} /> <span className="hidden text-muted-foreground sm:inline">AVAX</span></p>}
     </motion.div>
   );
 }
@@ -91,8 +91,8 @@ function LogicLayer({ name, fn, note, lit, tone = "on", children, top }: { name:
     >
       <span className={cn("size-1.5 shrink-0 rounded-full transition-colors duration-500", lit ? (tone === "on" ? "bg-primary" : "bg-warning") : "bg-muted-foreground/40")} />
       <div className="min-w-0 flex-1">
-        <p className="truncate font-mono text-[10px] text-foreground sm:text-xs">{fn}</p>
-        <p className="hidden truncate text-[10px] text-muted-foreground sm:block">{name} · {note}</p>
+        <p className="truncate font-mono text-[12px] text-foreground sm:text-xs">{fn}</p>
+        <p className="hidden truncate text-[12px] text-muted-foreground sm:block">{name} · {note}</p>
       </div>
       {children}
     </motion.div>
@@ -118,8 +118,8 @@ function Contract({ layer, paused, flow, vault }: { layer: Layer; paused: boolea
         ))}
         {/* header */}
         <div className="absolute inset-x-[7%] top-[6%] flex items-center justify-between gap-2">
-          <p className="truncate text-[11px] font-medium text-foreground sm:text-sm">CommunityVault</p>
-          <p className="hidden font-mono text-[10px] text-muted-foreground sm:block">0x3B8e…8E5b</p>
+          <p className="truncate text-[13px] font-medium text-foreground sm:text-sm">CommunityVault</p>
+          <p className="hidden font-mono text-[12px] text-muted-foreground sm:block">0x3B8e…8E5b</p>
         </div>
 
         {/* spine */}
@@ -129,7 +129,7 @@ function Contract({ layer, paused, flow, vault }: { layer: Layer; paused: boolea
           transition={{ duration: 0.8, ease: EASE }} />
 
         <LogicLayer top={34} fn="deposit()" name="Deposit logic" note={paused ? "gated" : "open"} lit={layer === "deposit"} tone={flow === "blocked" ? "off" : "on"}>
-          <span className="font-mono text-[10px] text-muted-foreground">+bal</span>
+          <span className="font-mono text-[12px] text-muted-foreground">+bal</span>
         </LogicLayer>
         <LogicLayer top={52} fn="whenNotPaused" name="Pause gate" note={paused ? "closed by owner" : "open"} lit={layer === "guard"}>
           <motion.span animate={{ rotate: paused ? 0 : -8 }} className={cn("transition-colors duration-500", paused ? "text-foreground" : "text-muted-foreground")}>
@@ -137,13 +137,13 @@ function Contract({ layer, paused, flow, vault }: { layer: Layer; paused: boolea
           </motion.span>
         </LogicLayer>
         <LogicLayer top={70} fn="withdraw()" name="Withdraw path" note="never gated" lit={layer === "withdraw"}>
-          <span className="font-mono text-[10px] text-muted-foreground">−bal</span>
+          <span className="font-mono text-[12px] text-muted-foreground">−bal</span>
         </LogicLayer>
 
         {/* balance readout */}
         <div className="absolute inset-x-[7%] bottom-[6%] flex items-end justify-between gap-2 border-t pt-2">
           <p className="eyebrow hidden sm:block">Vault balance</p>
-          <p className="text-sm text-foreground sm:text-xl"><CountUp value={vault} /> <span className="text-[10px] text-muted-foreground sm:text-xs">AVAX</span></p>
+          <p className="text-sm text-foreground sm:text-xl"><CountUp value={vault} /> <span className="text-[12px] text-muted-foreground sm:text-xs">AVAX</span></p>
         </div>
       </div>
 
@@ -188,7 +188,7 @@ export function ContractStage({ flow, step, paused, user, vault }: { flow: Flow;
       <AnimatePresence mode="wait">
         {label && (
           <motion.span key={step}
-            className={cn("absolute z-30 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap rounded-full border bg-background/90 px-3 py-1 font-mono text-[10px] sm:text-[11px]", flow === "blocked" ? "text-warning" : "text-foreground")}
+            className={cn("absolute z-30 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap rounded-full border bg-background/90 px-3 py-1 font-mono text-[12px] sm:text-[13px]", flow === "blocked" ? "text-warning" : "text-foreground")}
             style={{ top: `${label.top}%`, left: `${label.left}%` }}
             initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -6 }}
             transition={{ duration: 0.5, delay: 0.5, ease: EASE }}>

@@ -12,7 +12,7 @@ const tone: Record<string, string> = {
 
 export function ChainIcon({ chain, size = "md", className }: { chain: ChainId; size?: "sm" | "md" | "lg"; className?: string }) {
   const c = chainById(chain);
-  const s = size === "sm" ? "size-5 text-[8px]" : size === "lg" ? "size-10 text-[11px]" : "size-7 text-[9px]";
+  const s = size === "sm" ? "size-5 text-[8px]" : size === "lg" ? "size-10 text-[13px]" : "size-7 text-[11px]";
   return (
     <span
       title={c.name}

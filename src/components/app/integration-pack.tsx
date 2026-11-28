@@ -31,7 +31,7 @@ export function IntegrationPack({ contractName }: { contractName: string }) {
             <f.icon className="size-4 shrink-0 text-muted-foreground group-hover:text-primary" />
             <span className="min-w-0 flex-1">
               <span className="block text-sm font-medium text-foreground">{f.name}</span>
-              <span className="block font-mono text-[11px] text-muted-foreground">{f.file} · {f.size}</span>
+              <span className="block font-mono text-[13px] text-muted-foreground">{f.file} · {f.size}</span>
             </span>
             <Download className="size-3.5 shrink-0 text-muted-foreground opacity-60 group-hover:text-primary group-hover:opacity-100" />
           </button>

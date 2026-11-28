@@ -47,7 +47,7 @@ export function DeployPipeline({ current, done }: { current: number; done: boole
                   {active && <span className="absolute inset-0 animate-ping rounded-full border border-primary/60" />}
                   {isDone ? <Check key="c" className="animate-pop size-4" strokeWidth={3} /> : active ? <Loader2 className="size-4 animate-spin" /> : <s.icon className="size-4" />}
                 </span>
-                <span className={cn("mt-2.5 px-1.5 text-[11px] leading-tight transition-colors", isDone || active ? "font-medium text-foreground" : "text-muted-foreground")}>{s.label}</span>
+                <span className={cn("mt-2.5 px-1.5 text-[13px] leading-tight transition-colors", isDone || active ? "font-medium text-foreground" : "text-muted-foreground")}>{s.label}</span>
               </li>
             );
           })}
