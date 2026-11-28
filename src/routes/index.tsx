@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowUpRight, Check, KeyRound, FlaskConical, FileCheck2, Plus } from "lucide-react";
 import { SiteNav } from "@/components/landing/site-nav";
 import { HeroTerminal } from "@/components/landing/hero-terminal";
+import { PixelShaderBg } from "@/components/landing/pixel-shader-bg";
 import { Logo } from "@/components/app/logo";
 import { ChainIcon } from "@/components/app/chain-icon";
 import { chains } from "@/lib/mock-data";
@@ -43,14 +44,14 @@ function Cross({ className }: { className: string }) {
 
 function Landing() {
   return (
-    <div className="bg-aura min-h-screen bg-background">
+    <div className="bg-aura relative isolate min-h-screen bg-background">
+      <PixelShaderBg />
       <SiteNav />
 
       <section className="relative overflow-hidden">
         <div aria-hidden className="pointer-events-none absolute inset-0">
           <div className="absolute -top-40 left-1/2 h-[520px] w-[900px] -translate-x-1/2 rounded-full bg-primary/10 blur-3xl" />
           <div className="absolute right-[-10%] top-1/3 hidden h-[480px] w-[480px] rounded-full bg-primary/15 blur-3xl md:block" />
-          <div className="absolute inset-0 bg-grid opacity-[0.15] [mask-image:radial-gradient(60%_60%_at_50%_40%,black,transparent)]" />
           <div className="absolute inset-x-0 bottom-0 h-40 bg-linear-to-b from-transparent to-background" />
         </div>
         <div className="relative mx-auto grid max-w-7xl gap-28 px-6 pb-40 pt-28 md:px-11 lg:grid-cols-[1.05fr_1fr] lg:items-center lg:pt-44 lg:pb-60">
