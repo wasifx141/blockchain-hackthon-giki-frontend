@@ -9,9 +9,9 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/_workspace/simulate")({
   head: () => ({
     meta: [
-      { title: "How this contract works — ChainPilot" },
+      { title: "How this contract works — AvaCore" },
       { name: "description", content: "Watch funds and actions move through your smart contract, step by step, in plain English." },
-      { property: "og:title", content: "How this contract works — ChainPilot" },
+      { property: "og:title", content: "How this contract works — AvaCore" },
       { property: "og:description", content: "An animated, step-by-step simulation of your smart contract." },
     ],
   }),

@@ -7,11 +7,11 @@ export function AuthShell({ children }: { children: ReactNode }) {
   return (
     <div className="grid min-h-screen bg-background lg:grid-cols-2">
       <div className="flex flex-col px-8 py-11 sm:px-16">
-        <Link to="/" aria-label="ChainPilot home"><Logo /></Link>
+        <Link to="/" aria-label="AvaCore home"><Logo /></Link>
         <div className="mx-auto flex w-full max-w-sm flex-1 flex-col justify-center py-16">
           <div className="animate-fade-up">{children}</div>
         </div>
-        <p className="text-xs text-muted-foreground">© 2026 ChainPilot Labs</p>
+        <p className="text-xs text-muted-foreground">© 2026 AvaCore Labs</p>
       </div>
       <div className="relative hidden overflow-hidden bg-ink p-16 text-ink-foreground lg:flex lg:flex-col lg:justify-end">
         <div className="bg-hero-glow pointer-events-none absolute inset-0" />

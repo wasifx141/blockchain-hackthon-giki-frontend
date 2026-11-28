@@ -11,10 +11,10 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/_workspace/chat")({
   head: () => ({
     meta: [
-      { title: "AI Chat — ChainPilot" },
-      { name: "description", content: "Describe a smart contract and ChainPilot writes, explains and deploys it." },
-      { property: "og:title", content: "AI Chat — ChainPilot" },
-      { property: "og:description", content: "Describe a smart contract and ChainPilot writes, explains and deploys it." },
+      { title: "AI Chat — AvaCore" },
+      { name: "description", content: "Describe a smart contract and AvaCore writes, explains and deploys it." },
+      { property: "og:title", content: "AI Chat — AvaCore" },
+      { property: "og:description", content: "Describe a smart contract and AvaCore writes, explains and deploys it." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
@@ -98,7 +98,7 @@ function ChatPage() {
               <div className="animate-fade-up pt-16 text-center">
                 <LogoMark className="mx-auto size-12" />
                 <h1 className="mt-6 font-display text-5xl leading-none text-foreground">What do you want to build on-chain?</h1>
-                <p className="mx-auto mt-2 max-w-md text-sm text-muted-foreground">Describe it in plain English. ChainPilot writes the contract from audited templates and explains every line.</p>
+                <p className="mx-auto mt-2 max-w-md text-sm text-muted-foreground">Describe it in plain English. AvaCore writes the contract from audited templates and explains every line.</p>
                 <div className="mx-auto mt-8 grid max-w-xl gap-3 sm:grid-cols-2">
                   {suggestions.map((s) => (
                     <button key={s.text} onClick={() => send(s.text)}
@@ -172,7 +172,7 @@ function ChatPage() {
             </Button>
           </form>
           <p className="mx-auto mt-2 flex max-w-3xl items-center justify-center gap-2 text-[13px] text-muted-foreground">
-            <Sparkles className="size-3" /> Always deploy to a testnet first. ChainPilot never holds your keys.
+            <Sparkles className="size-3" /> Always deploy to a testnet first. AvaCore never holds your keys.
           </p>
         </div>
       </section>

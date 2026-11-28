@@ -95,10 +95,20 @@ export function useScrollAnimations(rootRef: RefObject<HTMLElement | null>) {
       });
     }, root);
 
-    // Fonts load after first paint and change line breaks; re-measure once they're ready.
+    // Trigger points are measured once, but the page keeps changing height after that
+    // (web fonts swap in, the hero terminal types out lines). Re-measure whenever the
+    // page's size changes so reveals fire at the right scroll position.
+    let refreshTimer: ReturnType<typeof setTimeout> | undefined;
+    const ro = new ResizeObserver(() => {
+      clearTimeout(refreshTimer);
+      refreshTimer = setTimeout(() => ScrollTrigger.refresh(), 120);
+    });
+    ro.observe(root);
     document.fonts?.ready.then(() => ScrollTrigger.refresh());
 
     return () => {
+      ro.disconnect();
+      clearTimeout(refreshTimer);
       ctx.revert();
       splits.forEach((s) => s.revert());
     };

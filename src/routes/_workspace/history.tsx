@@ -11,9 +11,9 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/_workspace/history")({
   head: () => ({
     meta: [
-      { title: "History — ChainPilot" },
+      { title: "History — AvaCore" },
       { name: "description", content: "A full timeline of your transactions and contract events." },
-      { property: "og:title", content: "History — ChainPilot" },
+      { property: "og:title", content: "History — AvaCore" },
       { property: "og:description", content: "A full timeline of your transactions and contract events." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

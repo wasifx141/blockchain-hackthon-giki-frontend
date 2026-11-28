@@ -16,7 +16,7 @@ function DocsLayout() {
     <div className="bg-aura min-h-screen bg-background">
       <header className="sticky top-0 z-30 border-b bg-background/90 md:bg-background/60 md:backdrop-blur-2xl">
         <div className="mx-auto flex h-16 max-w-7xl items-center gap-6 px-6 md:px-11">
-          <Link to="/" aria-label="ChainPilot home"><Logo /></Link>
+          <Link to="/" aria-label="AvaCore home"><Logo /></Link>
           <span className="hidden text-sm text-muted-foreground sm:inline">Docs</span>
           <div className="ml-auto flex items-center gap-2">
             <Link to="/dashboard" className="hidden rounded-md px-4 py-2 text-sm text-muted-foreground hover:text-foreground sm:block">Open app</Link>

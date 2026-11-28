@@ -12,9 +12,9 @@ import { useScrollAnimations } from "@/lib/use-scroll-animations";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "ChainPilot — Deploy real smart contracts by describing them" },
+      { title: "AvaCore — Deploy real smart contracts by describing them" },
       { name: "description", content: "Describe what you want, review audited Solidity, and deploy to Ethereum, Base, Arbitrum and more in minutes — no blockchain expertise needed." },
-      { property: "og:title", content: "ChainPilot — Deploy real smart contracts by describing them" },
+      { property: "og:title", content: "AvaCore — Deploy real smart contracts by describing them" },
       { property: "og:description", content: "Describe it, review audited code, deploy to any EVM chain in minutes." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -56,18 +56,18 @@ function Landing() {
         <div aria-hidden className="pointer-events-none absolute inset-0">
           <div className="absolute inset-x-0 bottom-0 h-40 bg-linear-to-b from-transparent to-background" />
         </div>
-        <div className="relative mx-auto grid max-w-7xl gap-28 px-6 pb-40 pt-28 md:px-11 lg:grid-cols-[1.05fr_1fr] lg:items-center lg:pt-44 lg:pb-60">
+        <div className="relative mx-auto grid max-w-7xl gap-20 px-6 pb-32 pt-16 md:px-11 lg:grid-cols-[1.05fr_1fr] lg:items-center lg:pt-20 lg:pb-40">
           <div>
             <a href="#chains" className="animate-fade-up glass inline-flex items-center gap-3 rounded-full border px-4 py-1.5 text-xs font-medium text-muted-foreground hover:text-foreground">
               <span className="relative flex size-1.5"><span className="absolute inset-0 animate-ping rounded-full bg-primary/70" /><span className="size-1.5 rounded-full bg-primary" /></span> v2.4 — Avalanche & BNB Chain now live
             </a>
-            <h1 data-split="load" className="mt-10 font-display text-[56px] leading-[0.92] text-foreground sm:text-[96px]">
+            <h1 data-split="load" className="mt-6 font-display text-[56px] leading-[0.92] text-foreground sm:text-[76px] xl:text-[84px]">
               <span className="text-outline">Smart contracts,</span><br /> written in <em>plain</em><br /> <em>English.</em>
             </h1>
-            <p className="animate-fade-up mt-10 max-w-md text-lg leading-relaxed text-muted-foreground" style={{ animationDelay: "120ms" }}>
-              ChainPilot turns a conversation into audited Solidity and deploys it from <span className="text-foreground">your own wallet</span>. No toolchain. No guesswork. No custody.
+            <p className="animate-fade-up mt-6 max-w-md text-lg leading-relaxed text-muted-foreground" style={{ animationDelay: "120ms" }}>
+              AvaCore turns a conversation into audited Solidity and deploys it from <span className="text-foreground">your own wallet</span>. No toolchain. No guesswork. No custody.
             </p>
-            <div className="animate-fade-up mt-12" style={{ animationDelay: "180ms" }}>
+            <div className="animate-fade-up mt-8" style={{ animationDelay: "180ms" }}>
               <Link to="/sign-up" className="group relative inline-flex h-14 items-center gap-4 rounded-full bg-gradient-primary pl-10 pr-3 text-[15px] font-medium text-primary-foreground shadow-(--shadow-button) transition-transform hover:-translate-y-0.5 active:scale-[0.98]">
                 Deploy your first contract
                 <span className="grid size-10 place-items-center rounded-full bg-background/90 text-primary transition-transform group-hover:rotate-45"><ArrowUpRight className="size-4" /></span>
@@ -137,26 +137,26 @@ function Landing() {
         <div className="mx-auto max-w-7xl px-6 py-32 md:px-11">
           <Eyebrow n="02">Security model</Eyebrow>
           <h2 data-split className="mt-10 max-w-3xl font-display text-5xl leading-[1] text-foreground sm:text-7xl">Contracts are permanent. <em className="text-primary">So is our caution.</em></h2>
-          <div data-reveal-group className="mt-14 grid gap-6 md:grid-cols-3">
+          <div data-reveal-group className="mt-10 grid gap-6 md:grid-cols-3">
             {[
               { icon: FileCheck2, t: "Audited parts only", d: "Every contract is composed from OpenZeppelin modules. Nothing security-critical is ever generated from scratch.", k: "OZ 5.1" },
               { icon: FlaskConical, t: "Testnet by default", d: "New contracts land on a free testnet. Mainnet requires an explicit, separate confirmation.", k: "Sepolia+" },
               { icon: KeyRound, t: "Non-custodial", d: "You sign in your own wallet. We never see, store or request a private key — ever.", k: "0 keys" },
             ].map((x, i) => (
-              <div key={x.t} className={"group glass relative rounded-3xl border p-11 transition-all hover:-translate-y-1 hover:shadow-elevated"}>
+              <div key={x.t} className={"group glass relative flex min-h-[300px] flex-col rounded-3xl border p-10 transition-[translate,box-shadow] hover:-translate-y-1 hover:shadow-elevated"}>
                 <div className="flex items-center justify-between">
-                  <x.icon className="size-5 text-primary" strokeWidth={1.5} />
+                  <x.icon className="size-8 text-primary" strokeWidth={1.5} />
                   <span className="eyebrow">{x.k}</span>
                 </div>
-                <h3 className="mt-10 text-lg font-medium text-foreground">{x.t}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{x.d}</p>
+                <h3 className="mt-auto pt-10 text-2xl font-semibold text-foreground">{x.t}</h3>
+                <p className="mt-3 text-base leading-relaxed text-muted-foreground">{x.d}</p>
               </div>
             ))}
           </div>
-          <div data-reveal-group className="mt-6 flex flex-wrap gap-3 font-mono text-xs">
+          <div data-reveal-group className="mt-6 flex flex-wrap gap-3 font-mono text-sm">
             {["Reentrancy", "Overflow", "Access control", "External calls", "ERC-2981", "Supply caps"].map((c) => (
-              <div key={c} className="glass flex items-center gap-3 rounded-full border px-6 py-3 text-muted-foreground">
-                <Check className="size-3.5 text-success" /> {c}
+              <div key={c} className="glass flex items-center gap-3 rounded-full border px-7 py-4 font-semibold text-foreground">
+                <Check className="size-4 text-success" strokeWidth={2.5} /> {c}
               </div>
             ))}
           </div>
@@ -204,11 +204,11 @@ function Landing() {
 
       <footer className="overflow-hidden">
         <div aria-hidden className="mt-32 border-t px-6 md:px-11">
-          <div data-parallax="12" className="select-none whitespace-nowrap font-display text-[19vw] leading-[0.85] text-primary">chainpilot</div>
+          <div data-parallax="12" className="select-none whitespace-nowrap font-display text-[27vw] leading-[0.85] text-primary">avacore</div>
         </div>
         <div className="mx-auto grid max-w-7xl gap-8 px-6 py-14 md:grid-cols-[1fr_auto_auto] md:items-center md:px-11">
           <Logo />
-          <p className="eyebrow">© 2026 ChainPilot Labs · Non-custodial by design</p>
+          <p className="eyebrow">© 2026 AvaCore Labs · Non-custodial by design</p>
           <div className="flex gap-7 text-sm text-muted-foreground"><a href="#" className="hover:text-foreground">Docs</a><a href="#" className="hover:text-foreground">Status</a><a href="#" className="hover:text-foreground">Privacy</a></div>
         </div>
       </footer>

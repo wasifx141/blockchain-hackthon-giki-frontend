@@ -9,9 +9,9 @@ import { AuthShell, Divider, SocialButtons } from "@/components/landing/auth-she
 export const Route = createFileRoute("/sign-up")({
   head: () => ({
     meta: [
-      { title: "Create account — ChainPilot" },
+      { title: "Create account — AvaCore" },
       { name: "description", content: "Start deploying on free testnets in minutes." },
-      { property: "og:title", content: "Create account — ChainPilot" },
+      { property: "og:title", content: "Create account — AvaCore" },
       { property: "og:description", content: "Start deploying on free testnets in minutes." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
@@ -63,7 +63,7 @@ function Page() {
       </form>
       {isUp && <p className="mt-4 text-xs text-muted-foreground">By creating an account you agree to our <a href="#" className="underline">Terms</a> and <a href="#" className="underline">Privacy Policy</a>.</p>}
       <p className="mt-8 text-sm text-muted-foreground">
-        {isUp ? "Already have an account? " : "New to ChainPilot? "}
+        {isUp ? "Already have an account? " : "New to AvaCore? "}
         <Link to={isUp ? "/sign-in" : "/sign-up"} className="font-medium text-primary hover:underline">{isUp ? "Sign in" : "Create an account"}</Link>
       </p>
     </AuthShell>

@@ -8,7 +8,7 @@ export function SiteNav() {
   return (
     <header className="sticky top-0 z-30 border-b border-border/40 bg-background/90 md:bg-background/40 md:backdrop-blur-2xl md:backdrop-saturate-150">
       <div className="mx-auto grid h-16 max-w-7xl grid-cols-[auto_1fr_auto] items-center gap-8 px-6 md:px-11">
-        <Link to="/" aria-label="ChainPilot home"><Logo /></Link>
+        <Link to="/" aria-label="AvaCore home"><Logo /></Link>
         <nav className="glass mx-auto hidden items-center gap-1.5 rounded-full border p-1.5 md:flex">
           {[["#how", "Method"], ["#chains", "Networks"], ["#security", "Security"], ["#customers", "Field notes"]].map(([h, l]) => (
             <a key={h} href={h} className="whitespace-nowrap rounded-full px-3.5 py-2 text-[13px] font-bold uppercase tracking-wide text-muted-foreground underline-offset-4 hover:underline transition-colors hover:bg-card/70 hover:text-foreground">{l}</a>

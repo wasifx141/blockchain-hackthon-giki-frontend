@@ -13,13 +13,13 @@ export const docSections = ["Getting started", "Core concepts", "Deploying", "In
 export const docs: DocPage[] = [
   {
     slug: "introduction", section: "Getting started", title: "Introduction", updated: "Nov 24, 2026",
-    lead: "ChainPilot turns a plain-English description into audited Solidity, simulates it, and deploys it from your own wallet.",
+    lead: "AvaCore turns a plain-English description into audited Solidity, simulates it, and deploys it from your own wallet.",
     blocks: [
-      { t: "p", text: "ChainPilot is built for founders, designers and developers who need a real smart contract but don't want to maintain a Solidity toolchain. You describe what you want; ChainPilot composes it from audited OpenZeppelin building blocks, explains every function, and walks you through deployment." },
+      { t: "p", text: "AvaCore is built for founders, designers and developers who need a real smart contract but don't want to maintain a Solidity toolchain. You describe what you want; AvaCore composes it from audited OpenZeppelin building blocks, explains every function, and walks you through deployment." },
       { t: "h2", id: "what-you-get", text: "What you get" },
       { t: "list", items: ["Readable Solidity composed from audited libraries, never generated from scratch.", "A plain-English explanation beside every function and modifier.", "Automated safety checks before anything touches a chain.", "An animated simulation that shows how funds and permissions move.", "A typed SDK, ABI and React hooks for your app."] },
       { t: "h2", id: "non-custodial", text: "Non-custodial by design" },
-      { t: "p", text: "ChainPilot never holds your private keys. Every deployment and admin action is signed in your own wallet, and the contract's owner is the address you choose." },
+      { t: "p", text: "AvaCore never holds your private keys. Every deployment and admin action is signed in your own wallet, and the contract's owner is the address you choose." },
       { t: "note", tone: "info", text: "Every network has a free testnet. We recommend deploying there first, simulating real transactions, and promoting to mainnet once you're confident." },
     ],
   },
@@ -31,7 +31,7 @@ export const docs: DocPage[] = [
       { t: "p", text: "Open Chat and describe the contract as you would to a colleague. Be specific about supply, prices, roles and who receives funds." },
       { t: "code", lang: "text", code: "An ERC-20 called Orbit with 100M fixed supply.\nHolders can burn their tokens. The owner can't mint more." },
       { t: "h2", id: "review", text: "2. Review the code" },
-      { t: "p", text: "ChainPilot returns the Solidity source with a safety summary. Ask follow-up questions or request changes in the same conversation." },
+      { t: "p", text: "AvaCore returns the Solidity source with a safety summary. Ask follow-up questions or request changes in the same conversation." },
       { t: "h2", id: "deploy", text: "3. Deploy" },
       { t: "p", text: "Click Deploy this contract, choose a testnet, and confirm the transaction in your wallet. The pipeline compiles, checks, deploys and verifies the source on the block explorer." },
       { t: "note", tone: "warn", text: "Mainnet deployments stay locked until you explicitly acknowledge the risks shown in the deployment page." },
@@ -39,9 +39,9 @@ export const docs: DocPage[] = [
   },
   {
     slug: "how-it-works", section: "Core concepts", title: "How generation works", updated: "Nov 20, 2026",
-    lead: "Why ChainPilot composes contracts from templates instead of writing them freehand.",
+    lead: "Why AvaCore composes contracts from templates instead of writing them freehand.",
     blocks: [
-      { t: "p", text: "Freely generated Solidity is a liability: small mistakes can lock funds forever. ChainPilot maps your description onto a catalog of audited templates and only configures parameters and extensions." },
+      { t: "p", text: "Freely generated Solidity is a liability: small mistakes can lock funds forever. AvaCore maps your description onto a catalog of audited templates and only configures parameters and extensions." },
       { t: "table", head: ["Stage", "What happens"], rows: [["Resolve", "Your description is matched to a template and extensions."], ["Configure", "Names, supply, prices and roles are filled in."], ["Compile", "solc 0.8.24 with optimizer, 200 runs."], ["Audit", "14 static checks, including reentrancy and access control."]] },
       { t: "h2", id: "supported", text: "Supported templates" },
       { t: "list", items: ["ERC-20 tokens (burnable, capped, permit)", "ERC-721 and ERC-1155 collections with royalties", "Payment splitters and vaults", "Vesting schedules with cliffs", "Multisig treasuries"] },
@@ -69,7 +69,7 @@ export const docs: DocPage[] = [
     blocks: [
       { t: "table", head: ["Stage", "Typical time"], rows: [["Draft → Compiling → Compiled", "~4 s"], ["Safety checks", "~3 s"], ["Ready to deploy", "—"], ["Wallet confirm", "You sign"], ["Confirming tx", "2–15 s"], ["Verifying on-chain → Verified", "~20 s"]] },
       { t: "h2", id: "gas", text: "Gas and fees" },
-      { t: "p", text: "You pay network gas from your wallet. ChainPilot shows an estimate before you sign; testnet gas is free from faucets." },
+      { t: "p", text: "You pay network gas from your wallet. AvaCore shows an estimate before you sign; testnet gas is free from faucets." },
     ],
   },
   {
@@ -83,15 +83,15 @@ export const docs: DocPage[] = [
     slug: "sdk", section: "Integrate", title: "TypeScript SDK", updated: "Nov 21, 2026",
     lead: "Call your deployed contract from any TypeScript app with full types.",
     blocks: [
-      { t: "code", lang: "bash", code: "npm install @chainpilot/sdk viem" },
-      { t: "code", lang: "ts", file: "orbit.ts", code: "import { createClient } from \"@chainpilot/sdk\";\nimport { orbit } from \"./generated/orbit\";\n\nconst client = createClient({ chain: \"base\" });\nconst balance = await client.read(orbit.balanceOf, [\"0x7aF3…19bE\"]);\nconsole.log(balance); // 1000000n" },
+      { t: "code", lang: "bash", code: "npm install @avacore/sdk viem" },
+      { t: "code", lang: "ts", file: "orbit.ts", code: "import { createClient } from \"@avacore/sdk\";\nimport { orbit } from \"./generated/orbit\";\n\nconst client = createClient({ chain: \"base\" });\nconst balance = await client.read(orbit.balanceOf, [\"0x7aF3…19bE\"]);\nconsole.log(balance); // 1000000n" },
     ],
   },
   {
     slug: "react-hooks", section: "Integrate", title: "React hooks", updated: "Nov 21, 2026",
     lead: "Drop-in hooks for reading state and sending transactions.",
     blocks: [
-      { t: "code", lang: "tsx", file: "MintButton.tsx", code: "import { useWrite } from \"@chainpilot/react\";\nimport { lumenPass } from \"./generated/lumen-pass\";\n\nexport function MintButton() {\n  const { write, isPending } = useWrite(lumenPass.mint);\n  return <button onClick={() => write({ value: 20000000000000000n })}>\n    {isPending ? \"Minting…\" : \"Mint pass\"}\n  </button>;\n}" },
+      { t: "code", lang: "tsx", file: "MintButton.tsx", code: "import { useWrite } from \"@avacore/react\";\nimport { lumenPass } from \"./generated/lumen-pass\";\n\nexport function MintButton() {\n  const { write, isPending } = useWrite(lumenPass.mint);\n  return <button onClick={() => write({ value: 20000000000000000n })}>\n    {isPending ? \"Minting…\" : \"Mint pass\"}\n  </button>;\n}" },
       { t: "note", tone: "info", text: "Hooks work with any wagmi-compatible wallet connector." },
     ],
   },
@@ -100,7 +100,7 @@ export const docs: DocPage[] = [
     lead: "Manage deployments programmatically.",
     blocks: [
       { t: "table", head: ["Method", "Endpoint", "Description"], rows: [["GET", "/v1/deployments", "List deployments"], ["GET", "/v1/deployments/:id", "Get one deployment"], ["POST", "/v1/contracts/generate", "Generate a contract from a prompt"], ["POST", "/v1/contracts/:id/simulate", "Run a simulation"]] },
-      { t: "code", lang: "bash", code: "curl https://api.chainpilot.dev/v1/deployments \\\n  -H \"Authorization: Bearer $CHAINPILOT_KEY\"" },
+      { t: "code", lang: "bash", code: "curl https://api.avacore.dev/v1/deployments \\\n  -H \"Authorization: Bearer $CHAINPILOT_KEY\"" },
     ],
   },
   {
@@ -108,7 +108,7 @@ export const docs: DocPage[] = [
     lead: "Answers to the questions we hear most.",
     blocks: [
       { t: "h2", id: "own", text: "Who owns the contract?" },
-      { t: "p", text: "You do. The deployer and owner is the wallet you sign with. ChainPilot has no admin rights." },
+      { t: "p", text: "You do. The deployer and owner is the wallet you sign with. AvaCore has no admin rights." },
       { t: "h2", id: "upgrade", text: "Can I change a contract after deploying?" },
       { t: "p", text: "Deployed contracts are immutable. Deploy a new version and migrate, or choose an upgradeable template up front." },
       { t: "h2", id: "audit", text: "Is this a substitute for a professional audit?" },

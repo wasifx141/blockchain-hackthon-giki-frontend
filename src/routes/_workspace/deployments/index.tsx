@@ -30,9 +30,9 @@ export const Route = createFileRoute("/_workspace/deployments/")({
   },
   head: () => ({
     meta: [
-      { title: "Deployments — ChainPilot" },
+      { title: "Deployments — AvaCore" },
       { name: "description", content: "Every contract you've deployed, with status, network and integration packs." },
-      { property: "og:title", content: "Deployments — ChainPilot" },
+      { property: "og:title", content: "Deployments — AvaCore" },
       { property: "og:description", content: "Every contract you've deployed, with status, network and integration packs." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
